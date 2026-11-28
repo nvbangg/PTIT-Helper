@@ -105,6 +105,7 @@ const initDrlPopup = async () => {
 };
 
 document.addEventListener("DOMContentLoaded", () => {
+  document.getElementById("version-badge").textContent = `v${chrome.runtime.getManifest().version}`;
   syncToggle("grades-toggle", "hideGrades");
   syncToggle("drl-unsubmitted-toggle", "drlIncludeUnsubmitted", false);
   initDrlPopup();

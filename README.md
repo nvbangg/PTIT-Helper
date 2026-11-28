@@ -9,6 +9,7 @@
 - Tính nhanh điểm tổng kết môn học
 - Tùy chọn ẩn điểm số/GPA trên các trang QLDT, Slink, DBPTIT
 - Hỗ trợ Ban cán sự duyệt nhanh phiếu điểm rèn luyện trên Slink
+- Hỗ trợ tự động điền checkbox form khảo sát, form đánh giá giảng viên,...
 
 <details> 
 <summary> Các tính năng cũ: </summary>

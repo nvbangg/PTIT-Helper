@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "PTIT Helper",
-  "version": "2.0",
+  "version": "2.1",
   "description": "Bộ công cụ tiện ích cho sinh viên PTIT",
   "author": "nvbangg (https://github.com/nvbangg)",
   "homepage_url": "https://chromewebstore.google.com/detail/ncckkgpgiplcmbmobjlffkbaaklohhbo",
@@ -57,6 +57,11 @@
       "js": ["content/slink-drl.js"],
       "run_at": "document_idle",
       "world": "MAIN"
+    },
+    {
+      "matches": ["https://slink.ptit.edu.vn/*"],
+      "js": ["content/slink-form.js"],
+      "run_at": "document_idle"
     }
   ],
 

@@ -50,6 +50,17 @@ button {
   gap: 8px;
 }
 
+.version-badge {
+  padding: 3px 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background: white;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 .header-icon-btn {
   display: inline-flex;
   align-items: center;
