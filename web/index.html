@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PTIT Helper - Tính điểm tổng kết môn học &amp; quy đổi GPA PTIT</title>
+    <meta
+      name="description"
+      content="Công cụ tính nhanh điểm tổng kết môn học PTIT, quy đổi điểm hệ 10 sang hệ 4 (GPA) và điểm chữ theo thang điểm chuẩn PTIT."
+    />
+    <meta name="theme-color" content="#f8fafc" />
+    <link rel="canonical" href="https://ptit-helper.pages.dev/" />
+    <link rel="icon" href="icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta
+      name="google-site-verification"
+      content="WjiI6MpSYsaDdM-tDeur57tw30YeMCuBNWTDpOQ4tK4"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:site_name" content="PTIT Helper" />
+    <meta property="og:url" content="https://ptit-helper.pages.dev/" />
+    <meta
+      property="og:title"
+      content="PTIT Helper - Tính điểm tổng kết môn học &amp; quy đổi GPA PTIT"
+    />
+    <meta
+      property="og:description"
+      content="Công cụ tính nhanh điểm tổng kết môn học PTIT, quy đổi điểm hệ 10 sang hệ 4 (GPA) và điểm chữ theo thang điểm chuẩn PTIT."
+    />
+    <meta property="og:image" content="https://ptit-helper.pages.dev/icon.png" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="1024" />
+    <meta property="og:image:alt" content="PTIT Helper" />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="PTIT Helper - Tính điểm tổng kết môn học &amp; quy đổi GPA PTIT"
+    />
+    <meta
+      name="twitter:description"
+      content="Công cụ tính nhanh điểm tổng kết môn học PTIT, quy đổi điểm hệ 10 sang hệ 4 (GPA) và điểm chữ theo thang điểm chuẩn PTIT."
+    />
+    <meta name="twitter:image" content="https://ptit-helper.pages.dev/icon.png" />
+    <meta name="twitter:image:alt" content="PTIT Helper" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "PTIT Helper - Tính điểm tổng kết môn học",
+        "url": "https://ptit-helper.pages.dev/",
+        "description": "Công cụ tính nhanh điểm tổng kết môn học PTIT, quy đổi điểm hệ 10 sang hệ 4 (GPA) và điểm chữ theo thang điểm chuẩn PTIT.",
+        "inLanguage": "vi",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "isAccessibleForFree": true
+      }
+    </script>
+  </head>
+
+  <body>
+    <main class="popup">
+      <div class="header">
+        <div class="brand">
+          <img src="icon.png" alt="PTIT Helper" />
+          <h1>PTIT Helper</h1>
+        </div>
+        <div class="header-actions">
+          <a
+            class="header-icon-btn store-link"
+            href="https://chromewebstore.google.com/detail/ncckkgpgiplcmbmobjlffkbaaklohhbo"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Mở trong Chrome Web Store"
+            aria-label="Mở trong Chrome Web Store"
+          >
+            <svg viewBox="0 0 256 223" width="18" height="18" aria-hidden="true">
+              <defs>
+                <path d="M255.98,0 L0,0 L0,204.84 C0,214.47 7.81,222.3 17.46,222.3 L238.54,222.3 C248.17,222.3 256,214.49 256,204.84 L255.98,0 Z" id="cws-bag"></path>
+                <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="cws-red">
+                  <stop stop-color="#D93025" offset="0%"></stop>
+                  <stop stop-color="#EA4335" offset="100%"></stop>
+                </linearGradient>
+                <linearGradient x1="74.94%" y1="95.83%" x2="19.81%" y2="-4.16%" id="cws-green">
+                  <stop stop-color="#1E8E3E" offset="0%"></stop>
+                  <stop stop-color="#34A853" offset="100%"></stop>
+                </linearGradient>
+                <linearGradient x1="59.9%" y1="-0.13%" x2="21.42%" y2="99.86%" id="cws-yellow">
+                  <stop stop-color="#FBBC04" offset="0%"></stop>
+                  <stop stop-color="#FCC934" offset="100%"></stop>
+                </linearGradient>
+                <mask id="cws-mask" fill="white">
+                  <use href="#cws-bag"></use>
+                </mask>
+              </defs>
+              <g>
+                <use href="#cws-bag" fill="#F1F3F4"></use>
+                <rect fill="#E8EAED" x="0" y="0" width="256" height="111.74"></rect>
+                <path d="M157.08,47.73 L98.91,47.73 C92.47,47.73 87.27,42.52 87.27,36.09 C87.27,29.66 92.47,24.45 98.91,24.45 L157.08,24.45 C163.51,24.45 168.71,29.66 168.71,36.09 C168.71,42.51 163.51,47.73 157.08,47.73 Z" fill="#FFFFFF"></path>
+                <g mask="url(#cws-mask)">
+                  <g transform="translate(17.46, 94.29)">
+                    <path d="M14.81,55.26 L30.05,101.75 L62.69,138.18 L110.54,55.27 L206.26,55.26 C187.15,22.21 151.44,0 110.54,0 C69.63,0 33.93,22.21 14.81,55.26 Z" fill="url(#cws-red)"></path>
+                    <path d="M110.52,221.11 L143.16,184.66 L158.38,138.18 L62.67,138.18 L14.81,55.26 C-4.24,88.33 -5.63,130.38 14.83,165.82 C35.27,201.25 72.37,221.07 110.52,221.11 Z" fill="url(#cws-green)"></path>
+                    <path d="M206.26,55.27 L110.54,55.27 L158.4,138.18 L110.54,221.11 C148.7,221.07 185.8,201.25 206.24,165.82 C226.71,130.38 225.31,88.35 206.26,55.27 Z" fill="url(#cws-yellow)"></path>
+                    <circle fill="#F1F3F4" cx="110.54" cy="110.54" r="55.26"></circle>
+                    <circle fill="#1A73E8" cx="110.54" cy="110.54" r="44.9"></circle>
+                  </g>
+                </g>
+              </g>
+            </svg>
+            <span class="sr-only">Mở trong Chrome Web Store</span>
+          </a>
+          <a
+            class="header-icon-btn github-link"
+            href="https://github.com/nvbangg/PTIT-Helper"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Mở GitHub Repository"
+            aria-label="Mở GitHub Repository"
+          >
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M8 0a8 8 0 0 0-2.53 15.6c.4.07.55-.17.55-.38v-1.33c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.88-1.16-.88-1.16-.72-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.7 1.2 1.83.85 2.28.65.07-.5.27-.85.5-1.05-1.77-.2-3.64-.89-3.64-3.96 0-.87.31-1.58.82-2.14-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82a7.7 7.7 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.93.08 2.13.51.56.82 1.27.82 2.14 0 3.08-1.87 3.76-3.65 3.96.28.25.53.72.53 1.46v2.16c0 .21.15.46.55.38A8 8 0 0 0 8 0Z" />
+            </svg>
+            <span class="sr-only">Mở GitHub Repository</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="calc-card" id="calc-card">
+        <div class="calc-header">
+          <div class="calc-title">
+            <svg class="calc-title-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="2" width="16" height="20" rx="2" />
+              <line x1="8" y1="6" x2="16" y2="6" />
+              <line x1="16" y1="14" x2="16" y2="18" />
+              <path d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01" />
+            </svg>
+            <span>Tính điểm tổng kết môn học</span>
+          </div>
+          <button type="button" class="calc-reset-btn" id="calc-reset-btn" title="Xóa các điểm đã nhập">
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+              <path d="M3 3v5h5" />
+            </svg>
+            <span>Đặt lại</span>
+          </button>
+        </div>
+
+        <div class="calc-body">
+          <div class="preset-section">
+            <span class="preset-title">Tỷ lệ mẫu:</span>
+            <div class="preset-chips">
+              <button type="button" class="preset-chip" data-weights="10,10,10,70">10-10-10-70</button>
+              <button type="button" class="preset-chip" data-weights="10,20,70">10-20-70</button>
+              <button type="button" class="preset-chip" data-weights="10,10,20,60">10-10-20-60</button>
+              <button type="button" class="preset-chip" data-weights="10,30,60">10-30-60</button>
+              <button type="button" class="preset-chip" data-weights="10,20,20,50">10-20-20-50</button>
+            </div>
+          </div>
+
+          <div class="calc-main-grid">
+            <div class="calc-inputs-col">
+              <div class="grade-col-headers">
+                <span class="col-head-weight">Tỷ lệ (%)</span>
+                <span class="col-head-sep"></span>
+                <span class="col-head-score">Điểm số</span>
+                <span class="col-head-action"></span>
+              </div>
+              <div class="grade-list" id="grade-list"></div>
+              <template id="grade-row-tpl">
+                <div class="grade-row">
+                  <div class="grade-col">
+                    <div class="weight-input-wrap">
+                      <input type="number" class="grade-input weight-input" step="any" placeholder="%" aria-label="Tỷ trọng thành phần" />
+                      <span class="grade-unit">%</span>
+                    </div>
+                  </div>
+                  <span class="grade-multiplier">×</span>
+                  <div class="grade-col">
+                    <input type="number" class="grade-input score-input" step="any" placeholder="Điểm" aria-label="Điểm thành phần" />
+                  </div>
+                  <button type="button" class="remove-row-btn" title="Xóa dòng">✕</button>
+                </div>
+              </template>
+              <div class="calc-actions">
+                <button type="button" class="add-row-btn" id="add-row-btn">+ Thêm hàng</button>
+                <span class="weight-stat" id="weight-stat">Nhập thiếu</span>
+              </div>
+            </div>
+
+            <div class="result-box">
+              <div class="result-box-title">KẾT QUẢ</div>
+              <div class="result-card-inner">
+                <div class="result-row primary">
+                  <span class="result-row-label">Hệ 10</span>
+                  <div class="result-val-wrap">
+                    <span class="result-row-val" id="res-scale10">-</span>
+                    <span class="info-help" id="exact-scale10-help" title="" style="display: none;">?</span>
+                  </div>
+                </div>
+                <div class="result-row">
+                  <span class="result-row-label">Hệ 4</span>
+                  <span class="result-row-val" id="res-scale4">-</span>
+                </div>
+                <div class="result-row letter-row">
+                  <span class="result-row-label">Tổng kết</span>
+                  <span class="result-row-val grade-badge" id="res-letter">-</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <details class="scale-table-wrap">
+            <summary class="scale-table-summary">Bảng quy đổi thang điểm PTIT</summary>
+            <table class="scale-table">
+              <thead>
+                <tr>
+                  <th>Điểm hệ 10</th>
+                  <th>Điểm hệ 4</th>
+                  <th>Điểm dạng chữ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>8.95 → 10.0</td><td>4.0</td><td><span class="grade-badge sm" data-grade="A+">A+</span></td></tr>
+                <tr><td>8.45 → &lt; 8.95</td><td>3.7</td><td><span class="grade-badge sm" data-grade="A">A</span></td></tr>
+                <tr><td>7.95 → &lt; 8.45</td><td>3.5</td><td><span class="grade-badge sm" data-grade="B+">B+</span></td></tr>
+                <tr><td>6.95 → &lt; 7.95</td><td>3.0</td><td><span class="grade-badge sm" data-grade="B">B</span></td></tr>
+                <tr><td>6.45 → &lt; 6.95</td><td>2.5</td><td><span class="grade-badge sm" data-grade="C+">C+</span></td></tr>
+                <tr><td>5.45 → &lt; 6.45</td><td>2.0</td><td><span class="grade-badge sm" data-grade="C">C</span></td></tr>
+                <tr><td>4.95 → &lt; 5.45</td><td>1.5</td><td><span class="grade-badge sm" data-grade="D+">D+</span></td></tr>
+                <tr><td>3.95 → &lt; 4.95</td><td>1.0</td><td><span class="grade-badge sm" data-grade="D">D</span></td></tr>
+                <tr><td>0.00 → &lt; 3.95</td><td>0.0</td><td><span class="grade-badge sm" data-grade="F">F</span></td></tr>
+              </tbody>
+            </table>
+            <div class="scale-table-note">* Điểm học phần hệ 10 làm tròn đến 1 chữ số thập phân</div>
+          </details>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
