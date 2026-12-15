@@ -197,7 +197,16 @@
                   <span class="result-row-label">Hệ 10</span>
                   <div class="result-val-wrap">
                     <span class="result-row-val" id="res-scale10">-</span>
-                    <span class="info-help" id="exact-scale10-help" title="" style="display: none;">?</span>
+                    <button
+                      type="button"
+                      class="info-help"
+                      id="exact-scale10-help"
+                      aria-label="Xem điểm chính xác"
+                      aria-expanded="false"
+                      aria-controls="exact-scale10-tooltip"
+                      hidden
+                    >?</button>
+                    <div class="exact-tooltip" id="exact-scale10-tooltip" role="tooltip" hidden></div>
                   </div>
                 </div>
                 <div class="result-row">
@@ -212,7 +221,7 @@
             </div>
           </div>
 
-          <details class="scale-table-wrap">
+          <details class="scale-table-wrap" open>
             <summary class="scale-table-summary">Bảng quy đổi thang điểm PTIT</summary>
             <table class="scale-table">
               <thead>

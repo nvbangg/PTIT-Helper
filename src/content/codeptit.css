@@ -1,99 +1,100 @@
+/* biome-ignore-all lint/complexity/noImportantStyles: content script CSS must override host page styles */
 .copy-btn,
 .title-copy-btn {
-  width: 26px;
-  height: 26px;
-  border-radius: 5px;
-  padding: 0;
-  background: transparent;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  border: none;
-  outline: none !important;
-  user-select: none;
-  cursor: pointer;
-  line-height: 1;
+	width: 26px;
+	height: 26px;
+	border-radius: 5px;
+	padding: 0;
+	background: transparent;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: relative;
+	border: none;
+	outline: none !important;
+	user-select: none;
+	cursor: pointer;
+	line-height: 1;
 }
 
 .copy-btn {
-  position: absolute;
-  top: 0;
-  right: 0;
+	position: absolute;
+	top: 0;
+	right: 0;
 }
 
 .title-copy-btn {
-  margin: 0 8px;
-  display: inline-flex;
-  vertical-align: middle;
-  align-items: center;
-  transform: translateY(-3px);
+	margin: 0 8px;
+	display: inline-flex;
+	vertical-align: middle;
+	align-items: center;
+	transform: translateY(-3px);
 }
 
 .check {
-  background: rgba(50, 205, 50, 1) !important;
+	background: rgba(50, 205, 50, 1) !important;
 }
 .check * {
-  visibility: hidden;
+	visibility: hidden;
 }
 .check::before {
-  content: "✓";
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white !important;
-  font-size: 20px;
-  font-weight: bold;
-  visibility: visible;
+	content: "✓";
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: white !important;
+	font-size: 20px;
+	font-weight: bold;
+	visibility: visible;
 }
 
 .cph-btn,
 .switch-btn,
 .submit-btn {
-  width: auto;
-  height: 26px !important;
-  border-radius: 8px !important;
-  padding: 2px 8px;
-  background: rgba(255, 165, 0, 0.5);
-  color: #000;
-  font-size: 14px !important;
-  display: inline-flex !important;
-  align-items: center;
-  gap: 6px;
-  white-space: normal;
-  border: none;
-  outline: none !important;
-  user-select: none;
-  cursor: pointer;
-  margin-left: 5px;
-  vertical-align: middle;
-  position: relative;
+	width: auto;
+	height: 26px !important;
+	border-radius: 8px !important;
+	padding: 2px 8px;
+	background: rgba(255, 165, 0, 0.5);
+	color: #000;
+	font-size: 14px !important;
+	display: inline-flex !important;
+	align-items: center;
+	gap: 6px;
+	white-space: normal;
+	border: none;
+	outline: none !important;
+	user-select: none;
+	cursor: pointer;
+	margin-left: 5px;
+	vertical-align: middle;
+	position: relative;
 }
 
 .cph-btn svg {
-  width: 18px;
-  height: 18px;
+	width: 18px;
+	height: 18px;
 }
 
 .switch-btn {
-  border: 1px solid rgba(30, 144, 255, 0.4) !important;
-  color: rgba(30, 144, 255, 0.8) !important;
-  background: none !important;
+	border: 1px solid rgba(30, 144, 255, 0.4) !important;
+	color: rgba(30, 144, 255, 0.8) !important;
+	background: none !important;
 }
 
 .action-bar {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 6px;
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 6px;
 }
 
 .submit-btn {
-  height: 30px !important;
-  display: block !important;
-  margin-left: auto;
-  margin-top: 8px;
+	height: 30px !important;
+	display: block !important;
+	margin-left: auto;
+	margin-top: 8px;
 }

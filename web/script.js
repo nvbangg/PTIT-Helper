@@ -30,9 +30,16 @@ const initGradeCalculator = () => {
 	const resScale4El = document.getElementById("res-scale4");
 	const resLetterEl = document.getElementById("res-letter");
 	const exactInfoEl = document.getElementById("exact-scale10-help");
+	const exactTooltipEl = document.getElementById("exact-scale10-tooltip");
 	const presetChipEls = document.querySelectorAll(".preset-chip");
 
 	if (!calcCardEl || !gradeListEl || !rowTpl) return;
+
+	const setExactTooltipOpen = (isOpen) => {
+		if (!exactInfoEl || !exactTooltipEl) return;
+		exactTooltipEl.hidden = !isOpen;
+		exactInfoEl.setAttribute("aria-expanded", String(isOpen));
+	};
 
 	const saveTempState = (rowsData) => {
 		try {
@@ -131,16 +138,23 @@ const initGradeCalculator = () => {
 
 			const exactScoreDisplay = roundTo(exactScore, 4);
 			const isDiff = exactScoreDisplay !== round10;
-			if (exactInfoEl) {
-				exactInfoEl.style.display = isDiff ? "inline-flex" : "none";
-				if (isDiff) exactInfoEl.title = `Điểm chính xác: ${exactScoreDisplay}`;
+			if (exactInfoEl && exactTooltipEl) {
+				exactInfoEl.hidden = !isDiff;
+				if (isDiff) {
+					exactTooltipEl.textContent = `Điểm chính xác: ${exactScoreDisplay}`;
+				} else {
+					setExactTooltipOpen(false);
+				}
 			}
 		} else {
 			resScale10El.textContent = "-";
 			resScale4El.textContent = "-";
 			resLetterEl.textContent = "-";
 			resLetterEl.dataset.grade = "-";
-			if (exactInfoEl) exactInfoEl.style.display = "none";
+			if (exactInfoEl) {
+				exactInfoEl.hidden = true;
+				setExactTooltipOpen(false);
+			}
 		}
 
 		updatePresetChips(rowsData.map((row) => row.weight).join(","));
@@ -218,6 +232,25 @@ const initGradeCalculator = () => {
 		});
 		calcGrades();
 		scoreInputs[0]?.focus();
+	});
+
+	exactInfoEl?.addEventListener("click", () => {
+		setExactTooltipOpen(exactTooltipEl?.hidden ?? false);
+	});
+
+	document.addEventListener("pointerdown", (event) => {
+		if (
+			exactTooltipEl &&
+			!exactTooltipEl.hidden &&
+			!exactInfoEl?.contains(event.target) &&
+			!exactTooltipEl.contains(event.target)
+		) {
+			setExactTooltipOpen(false);
+		}
+	});
+
+	document.addEventListener("keydown", (event) => {
+		if (event.key === "Escape") setExactTooltipOpen(false);
 	});
 
 	let initRows = [
